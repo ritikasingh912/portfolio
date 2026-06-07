@@ -6,6 +6,14 @@
 
     <title>Ritika Portfolio</title>
 
+    <link rel="icon" href="favicon.png">
+
+    <meta name="description" content="UI/UX Designer Portfolio of Ritika Singh showcasing projects, skills and case studies.">
+
+<meta name="keywords" content="UI UX Designer, Figma Designer, Portfolio, Web Design, Mobile App Design">
+
+<meta name="author" content="Ritika Singh">
+
     <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -20,7 +28,6 @@
         </div>
 
         <nav>
-            <div class="menu-toggle">☰</div>
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -30,6 +37,10 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+
+        <div class="menu-toggle">
+    <i class="fas fa-bars"></i>
+</div>
 
         <button class="hire-btn" onclick="location.href='#contact'">
     Hire Me
@@ -351,6 +362,7 @@
             </div>
 
             <div class="project-overlay">
+                
 
                 <h3>Flavourium</h3>
 
@@ -432,28 +444,31 @@
 
         <!-- RIGHT BOX -->
 
-        <div class="contact-form contact-right">
+        <form
+action="https://formsubmit.co/ritikasingh9122004@gmail.com"
+method="POST"
+class="contact-form">
 
-            <input
-                type="text"
-                placeholder="Your Name"
-            >
+    <input type="text"
+    name="name"
+    placeholder="Your Name"
+    required>
 
-            <input
-                type="email"
-                placeholder="Your Email"
-            >
+    <input type="email"
+    name="email"
+    placeholder="Your Email"
+    required>
 
-            <textarea
-                rows="6"
-                placeholder="Your Message"
-            ></textarea>
+    <textarea
+    name="message"
+    placeholder="Your Message"
+    required></textarea>
 
-            <button>
-                Send Message
-            </button>
+    <button type="submit">
+        Send Message
+    </button>
 
-        </div>
+</form>
 
     </div>
 
@@ -512,11 +527,9 @@
 const toggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector("nav ul");
 
-if(toggle && nav){
-    toggle.addEventListener("click", () => {
-        nav.classList.toggle("show");
-    });
-}
+toggle.addEventListener("click", () => {
+    nav.classList.toggle("show");
+});
 
 
 // =====================
